@@ -1,0 +1,1315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NHL CENTER ICE MID-SEASON staging results</title>
+  <style>
+    body { font-family: Georgia, serif; color: #1c1c1c; margin: 2rem auto; max-width: 1200px; padding: 0 1rem 3rem; }
+    h1 { font-size: 1.6rem; margin-bottom: 0.2rem; }
+    .ran { margin: 0.15rem 0 1rem; }
+    h2 { font-size: 1.25rem; margin-top: 2.2rem; }
+    p { line-height: 1.45; }
+    .coverage { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.45; }
+    .coverage ul { margin: 0.3rem 0 0; padding-left: 1.25rem; }
+    .coverage li { margin: 0.28rem 0; }
+    .summary { display: flex; gap: 1rem; margin: 1.2rem 0; flex-wrap: wrap; }
+    .summary div { border: 1px solid #ddd; padding: 0.8rem 1rem; min-width: 7rem; }
+    .summary strong { display: block; font-size: 1.4rem; }
+    .filters { display: flex; flex-wrap: wrap; gap: 0.7rem 1rem; align-items: end; margin: 0.6rem 0 1rem; font-family: ui-sans-serif, system-ui, sans-serif; }
+    .filters label { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.82rem; }
+    .filters select { font: inherit; font-size: 0.92rem; min-width: 9rem; max-width: 18rem; padding: 0.3rem 0.4rem; }
+    .filters button { font: inherit; padding: 0.35rem 0.7rem; }
+    #filter-count { margin: 0; align-self: center; }
+    table { border-collapse: collapse; width: 100%; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.92rem; }
+    th, td { border-bottom: 1px solid #e4e4e4; text-align: left; padding: 0.45rem 0.5rem; vertical-align: top; }
+    th { background: #102a43; color: white; position: sticky; top: 0; }
+    tr.fail { background: #fde8e8; }
+    tr.pass td:last-child { color: #0b6b2f; font-weight: 600; }
+    tr.fail td:last-child { color: #9b1c1c; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>NHL CENTER ICE MID-SEASON on staging</h1>
+  <p class="ran">Run on December 24, 2026, 3:19 PM CT.</p>
+  <div class="coverage">
+    <ul>
+      <li>Staging has not received the Mid-Season change, so NHL CENTER ICE MID-SEASON must be absent.</li>
+<li>The older NHL CENTER ICE offer may still be present. That is recorded as Mid-Season not shown.</li>
+<li>Every package was checked on every sales channel and viewing type.</li>
+<li>Music Choice Service ONLY removes Sports, so that package is recorded as not offered.</li>
+<li>This check is Satellite only.</li>
+    </ul>
+  </div>
+  <div class="summary">
+    <div><strong>111</strong>Checks</div>
+    <div><strong>12</strong>Passed</div>
+    <div><strong>99</strong>Failed</div>
+    <div><strong>11</strong>Packages</div>
+  </div>
+
+  <h2>Failures (99)</h2>
+  <p>99 checks failed. Filter the table to Result: Fail.</p>
+
+  <h2>Every check</h2>
+  <div class="filters">
+    <label>Calculator<select data-column="calculator"><option value="">All</option><option value="Satellite">Satellite</option></select></label>
+    <label>Sales channel<select data-column="channel"><option value="">All</option><option value="Alorica">Alorica</option><option value="Dealer">Dealer</option><option value="DIRECTV">DIRECTV</option><option value="National Accounts">National Accounts</option><option value="Telco">Telco</option></select></label>
+    <label>Viewing<select data-column="viewing"><option value="">All</option><option value="Business Viewing">Business Viewing</option><option value="Private Viewing">Private Viewing</option><option value="Public Viewing">Public Viewing</option></select></label>
+    <label>Customer type<select data-column="customer"><option value="">All</option><option value="Not asked">Not asked</option></select></label>
+    <label>Package<select data-column="package"><option value="">All</option><option value="Business Entertainment™ Pack">Business Entertainment™ Pack</option><option value="Business Select™ Pack">Business Select™ Pack</option><option value="Business Xtra Pack">Business Xtra Pack</option><option value="Comercial Más Ultra™ Pack">Comercial Más Ultra™ Pack</option><option value="Comercial Óptimo Más Pack">Comercial Óptimo Más Pack</option><option value="Commercial Basic Plus">Commercial Basic Plus</option><option value="Commercial Basic Plus - No Locals">Commercial Basic Plus - No Locals</option><option value="Commercial Entertainment Pack">Commercial Entertainment Pack</option><option value="Commercial Entertainment Pack Small Bar Offer">Commercial Entertainment Pack Small Bar Offer</option><option value="Commercial Xtra™ Pack">Commercial Xtra™ Pack</option><option value="Music Choice Service ONLY">Music Choice Service ONLY</option></select></label>
+    <label>Check<select data-column="check"><option value="">All</option><option value="NHL CENTER ICE MID-SEASON">NHL CENTER ICE MID-SEASON</option><option value="Sports">Sports</option></select></label>
+    <label>Result<select data-column="result"><option value="">All</option><option value="Fail">Fail</option><option value="Pass">Pass</option></select></label>
+    <button type="button" id="clear-filters">Clear filters</button>
+    <p id="filter-count"></p>
+  </div>
+  <table>
+    <thead>
+      <tr><th>Calculator</th><th>Sales channel</th><th>Viewing</th><th>Customer type</th><th>Package</th><th>Check</th><th>Expected</th><th>Actual</th><th>Result</th></tr>
+    </thead>
+    <tbody>
+      <tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Public Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Entertainment Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Entertainment Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Entertainment Pack Small Bar Offer" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Entertainment Pack Small Bar Offer</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Xtra™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Xtra™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Public Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Public Viewing" data-customer="Not asked" data-package="Comercial Más Ultra™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Más Ultra™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="pass" data-calculator="Satellite" data-channel="Alorica" data-viewing="Public Viewing" data-customer="Not asked" data-package="Music Choice Service ONLY" data-check="Sports" data-result="Pass">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Music Choice Service ONLY</td>
+        <td>Sports</td>
+        <td>Not offered</td>
+        <td>Not offered</td>
+        <td>Pass</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Business Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Business Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Entertainment™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Entertainment™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Xtra Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Xtra Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Business Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="pass" data-calculator="Satellite" data-channel="Alorica" data-viewing="Business Viewing" data-customer="Not asked" data-package="Music Choice Service ONLY" data-check="Sports" data-result="Pass">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Music Choice Service ONLY</td>
+        <td>Sports</td>
+        <td>Not offered</td>
+        <td>Not offered</td>
+        <td>Pass</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Private Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Private Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Entertainment™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Entertainment™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Xtra Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Xtra Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Alorica" data-viewing="Private Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="pass" data-calculator="Satellite" data-channel="Alorica" data-viewing="Private Viewing" data-customer="Not asked" data-package="Music Choice Service ONLY" data-check="Sports" data-result="Pass">
+        <td>Satellite</td>
+        <td>Alorica</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Music Choice Service ONLY</td>
+        <td>Sports</td>
+        <td>Not offered</td>
+        <td>Not offered</td>
+        <td>Pass</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Public Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Entertainment Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Entertainment Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Entertainment Pack Small Bar Offer" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Entertainment Pack Small Bar Offer</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Xtra™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Xtra™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Public Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Public Viewing" data-customer="Not asked" data-package="Comercial Más Ultra™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Más Ultra™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="pass" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Public Viewing" data-customer="Not asked" data-package="Music Choice Service ONLY" data-check="Sports" data-result="Pass">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Music Choice Service ONLY</td>
+        <td>Sports</td>
+        <td>Not offered</td>
+        <td>Not offered</td>
+        <td>Pass</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Business Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Business Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Entertainment™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Entertainment™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Xtra Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Xtra Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Business Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="pass" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Business Viewing" data-customer="Not asked" data-package="Music Choice Service ONLY" data-check="Sports" data-result="Pass">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Music Choice Service ONLY</td>
+        <td>Sports</td>
+        <td>Not offered</td>
+        <td>Not offered</td>
+        <td>Pass</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Private Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Private Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Entertainment™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Entertainment™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Xtra Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Xtra Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Private Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="pass" data-calculator="Satellite" data-channel="DIRECTV" data-viewing="Private Viewing" data-customer="Not asked" data-package="Music Choice Service ONLY" data-check="Sports" data-result="Pass">
+        <td>Satellite</td>
+        <td>DIRECTV</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Music Choice Service ONLY</td>
+        <td>Sports</td>
+        <td>Not offered</td>
+        <td>Not offered</td>
+        <td>Pass</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Public Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Entertainment Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Entertainment Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Entertainment Pack Small Bar Offer" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Entertainment Pack Small Bar Offer</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Xtra™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Xtra™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Public Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Public Viewing" data-customer="Not asked" data-package="Comercial Más Ultra™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Más Ultra™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="pass" data-calculator="Satellite" data-channel="Dealer" data-viewing="Public Viewing" data-customer="Not asked" data-package="Music Choice Service ONLY" data-check="Sports" data-result="Pass">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Music Choice Service ONLY</td>
+        <td>Sports</td>
+        <td>Not offered</td>
+        <td>Not offered</td>
+        <td>Pass</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Business Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Business Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Entertainment™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Entertainment™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Xtra Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Xtra Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Business Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="pass" data-calculator="Satellite" data-channel="Dealer" data-viewing="Business Viewing" data-customer="Not asked" data-package="Music Choice Service ONLY" data-check="Sports" data-result="Pass">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Music Choice Service ONLY</td>
+        <td>Sports</td>
+        <td>Not offered</td>
+        <td>Not offered</td>
+        <td>Pass</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Private Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Private Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Entertainment™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Entertainment™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Xtra Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Xtra Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Dealer" data-viewing="Private Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="pass" data-calculator="Satellite" data-channel="Dealer" data-viewing="Private Viewing" data-customer="Not asked" data-package="Music Choice Service ONLY" data-check="Sports" data-result="Pass">
+        <td>Satellite</td>
+        <td>Dealer</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Music Choice Service ONLY</td>
+        <td>Sports</td>
+        <td>Not offered</td>
+        <td>Not offered</td>
+        <td>Pass</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Public Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Entertainment Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Entertainment Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Xtra™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Xtra™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Public Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Public Viewing" data-customer="Not asked" data-package="Comercial Más Ultra™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Más Ultra™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Business Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Business Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Entertainment™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Entertainment™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Xtra Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Xtra Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Business Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Private Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Private Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Entertainment™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Entertainment™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Xtra Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Xtra Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="National Accounts" data-viewing="Private Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>National Accounts</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Public Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Entertainment Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Entertainment Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Entertainment Pack Small Bar Offer" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Entertainment Pack Small Bar Offer</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Public Viewing" data-customer="Not asked" data-package="Commercial Xtra™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Xtra™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Public Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Public Viewing" data-customer="Not asked" data-package="Comercial Más Ultra™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Más Ultra™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="pass" data-calculator="Satellite" data-channel="Telco" data-viewing="Public Viewing" data-customer="Not asked" data-package="Music Choice Service ONLY" data-check="Sports" data-result="Pass">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Public Viewing</td>
+        <td>Not asked</td>
+        <td>Music Choice Service ONLY</td>
+        <td>Sports</td>
+        <td>Not offered</td>
+        <td>Not offered</td>
+        <td>Pass</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Business Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Business Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Entertainment™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Entertainment™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Business Viewing" data-customer="Not asked" data-package="Business Xtra Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Business Xtra Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Business Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="pass" data-calculator="Satellite" data-channel="Telco" data-viewing="Business Viewing" data-customer="Not asked" data-package="Music Choice Service ONLY" data-check="Sports" data-result="Pass">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Business Viewing</td>
+        <td>Not asked</td>
+        <td>Music Choice Service ONLY</td>
+        <td>Sports</td>
+        <td>Not offered</td>
+        <td>Not offered</td>
+        <td>Pass</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Private Viewing" data-customer="Not asked" data-package="Commercial Basic Plus" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Private Viewing" data-customer="Not asked" data-package="Commercial Basic Plus - No Locals" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Commercial Basic Plus - No Locals</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Select™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Select™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Entertainment™ Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Entertainment™ Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Private Viewing" data-customer="Not asked" data-package="Business Xtra Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Business Xtra Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="fail" data-calculator="Satellite" data-channel="Telco" data-viewing="Private Viewing" data-customer="Not asked" data-package="Comercial Óptimo Más Pack" data-check="NHL CENTER ICE MID-SEASON" data-result="Fail">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Comercial Óptimo Más Pack</td>
+        <td>NHL CENTER ICE MID-SEASON</td>
+        <td>Not shown</td>
+        <td>Shown</td>
+        <td>Fail</td>
+      </tr>
+<tr class="pass" data-calculator="Satellite" data-channel="Telco" data-viewing="Private Viewing" data-customer="Not asked" data-package="Music Choice Service ONLY" data-check="Sports" data-result="Pass">
+        <td>Satellite</td>
+        <td>Telco</td>
+        <td>Private Viewing</td>
+        <td>Not asked</td>
+        <td>Music Choice Service ONLY</td>
+        <td>Sports</td>
+        <td>Not offered</td>
+        <td>Not offered</td>
+        <td>Pass</td>
+      </tr>
+    </tbody>
+  </table>
+  <script>
+    const rows = [...document.querySelectorAll('tbody tr')];
+    const selects = [...document.querySelectorAll('.filters select')];
+    const count = document.querySelector('#filter-count');
+    const apply = () => {
+      let shown = 0;
+      for (const row of rows) {
+        const visible = selects.every((select) => !select.value || row.getAttribute('data-' + select.dataset.column) === select.value);
+        row.hidden = !visible;
+        if (visible) shown += 1;
+      }
+      count.textContent = shown + ' of ' + rows.length + ' shown';
+    };
+    for (const select of selects) select.addEventListener('change', apply);
+    document.querySelector('#clear-filters').addEventListener('click', () => {
+      for (const select of selects) select.value = '';
+      apply();
+    });
+    apply();
+  </script>
+</body>
+</html>
